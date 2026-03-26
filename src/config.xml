@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<PrecipitatorConfig>
+  <SensorConnection>
+    <Host>192.168.0.101</Host>
+    <Port>64000</Port>
+    <Timeout>30</Timeout>
+  </SensorConnection>
+  <Record>
+    <RecodeFolderPath>record</RecodeFolderPath>
+    <ReportFolderPath>report</ReportFolderPath>
+  </Record>
+  <FTPServer>
+    <Host>192.168.0.1</Host>
+    <Port>80</Port>
+    <Account></Account>
+    <Password></Password>
+  </FTPServer>  
+  <腳踏板連線資訊>
+    <COM>COM6</COM>
+  </腳踏板連線資訊>
+  <Measurement>
+    <溝竟尺寸上限>5.5</溝竟尺寸上限>
+    <溝竟尺寸下限>4.5</溝竟尺寸下限>
+    <真圓度上限>1.2</真圓度上限>
+    <真圓度下限>0.1</真圓度下限>
+    <心差上限>15.5</心差上限>
+    <心差下限>0 </心差下限>
+  </Measurement>
+  <System>
+    <TestFlag>1</TestFlag>  <!-- Test Model ==> 1:True(不連結感測器), 0:False(連結感測器) -->
+  </System>
+</PrecipitatorConfig>
+
+

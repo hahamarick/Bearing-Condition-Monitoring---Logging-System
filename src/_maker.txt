@@ -1,0 +1,69 @@
+
+License Info:24650480
+
+https://qr.ioi.tw/zh/
+
+pyinstaller -F -w .\MainWindow.py  # 產生.exe檔
+pyinstaller -D .\MainWindow.py     # 產生測試執行檔
+pyinstaller -F .\MainWindow.py     # 產生配置檔
+pyinstaller -w .\MainWindow.spec   # 依據.spec編輯執行檔
+
+加入icon
+pyinstaller -F -w .\Generator_Key.py --icon=G:\立霸程式\立霸\ui\exe_icon.ico
+pyinstaller -w .\MainWindow.spec --icon=G:\立霸\立霸程式\立霸\ui\exe_icon.ico
+
+打包過程缺少pyzbar資源 (ref : https://zhuanlan.zhihu.com/p/511234227)
+### VMWare ###
+             binaries=[
+                (
+                    r'C:\Users\admin\AppData\Local\Programs\Python\Python37\Lib\site-packages\pyzbar\libzbar-64.dll',
+                    r'.\pyzbar'
+                ),
+                (
+                    r'C:\Users\admin\AppData\Local\Programs\Python\Python37\Lib\site-packages\pyzbar\libiconv.dll',
+                    r'.\pyzbar'
+                )    
+             ],
+             datas=[
+                (
+                    r'C:\Users\admin\AppData\Local\Programs\Python\Python37\Lib\site-packages\pyzbar\libzbar-64.dll',
+                    r'pyzbar'
+                ),
+                (
+                    r'C:\Users\admin\AppData\Local\Programs\Python\Python37\Lib\site-packages\pyzbar\libiconv.dll',
+                    r'pyzbar'
+                )            
+             ],
+
+### 個人電腦 ###
+             binaries=[
+                (
+                    r'C:\Users\haham\AppData\Local\Programs\Python\Python37\Lib\site-packages\pyzbar\libzbar-64.dll',
+                    r'.\pyzbar'
+                ),
+                (
+                    r'C:\Users\haham\AppData\Local\Programs\Python\Python37\Lib\site-packages\pyzbar\libiconv.dll',
+                    r'.\pyzbar'
+                )    
+             ],
+             datas=[
+                (
+                    r'C:\Users\haham\AppData\Local\Programs\Python\Python37\Lib\site-packages\pyzbar\libzbar-64.dll',
+                    r'pyzbar'
+                ),
+                (
+                    r'C:\Users\haham\AppData\Local\Programs\Python\Python37\Lib\site-packages\pyzbar\libiconv.dll',
+                    r'pyzbar'
+                )            
+             ],
+
+
+## 如何使用pyinstaller打包32位的exe
+https://www.cnblogs.com/sfriend/p/10923330.html        
+
+## Python在64位windows系统上打包32位exe程序
+https://zhuanlan.zhihu.com/p/426252279
+
+## PyInstaller 教學
+http://scm.zoomquiet.top/data/20180228155301/index.html
+
